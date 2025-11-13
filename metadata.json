@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Poster Reviewer",
+  "description": "An application that uses AI to analyze poster images for design quality. Users can upload posters to receive a score and actionable feedback on clarity, text readability, color balance, and layout simplicity.",
+  "requestFramePermissions": []
+}
